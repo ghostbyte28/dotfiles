@@ -1,0 +1,16 @@
+[SERVER_CONFIG]
+ENV=staging
+DEBUG_MODE=true
+MAX_CONNECTIONS=500
+TIMEOUT=30
+
+[DATABASE]
+DB_HOST=10.0.14.55
+DB_PORT=5432
+DB_NAME=quickjot_stage_v2
+
+[AUTH]
+# Temporary local override for testing new login flow
+STAGING_USER='alex.vance'
+AUTH_TIMEOUT=3600
+SESSION_DRIVER=file
