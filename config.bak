@@ -10,7 +10,6 @@ DB_PORT=5432
 DB_NAME=quickjot_stage_v2
 
 [AUTH]
-# Temporary local override for testing new login flow
-STAGING_USER='alex.vance'
+# Removed local overrides. Use environment variables for user credentials.
 AUTH_TIMEOUT=3600
 SESSION_DRIVER=file
